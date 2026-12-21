@@ -30,7 +30,9 @@
         "small-groups",
         "simple-donation"
       ],
-      "status": "pending"
+      "status": "done",
+      "completedAt": "2026-12-21",
+      "slug": "how-churches-can-use-qr-codes-to-enhance"
     },
     {
       "topic": "The complete guide to open house lead capture for real estate agents",
